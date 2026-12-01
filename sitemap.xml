@@ -2,9 +2,9 @@
 <!-- Indexable pages ONLY. Do not list gated /work/ pages (they're noindex).
      Replace drorberel.com with your domain and update lastmod when pages change. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://drorberel.com/</loc><lastmod>2026-01-01</lastmod></url>
-  <url><loc>https://drorberel.com/thinking/the-em-dash-manifesto</loc><lastmod>2026-01-01</lastmod></url>
-  <url><loc>https://drorberel.com/thinking/its-not-this-its-that</loc><lastmod>2026-01-02</lastmod></url>
-  <url><loc>https://drorberel.com/lab/em-dash-ipsum</loc><lastmod>2026-01-03</lastmod></url>
-  <url><loc>https://drorberel.com/lab/the-dashinator</loc><lastmod>2026-01-03</lastmod></url>
+  <url><loc>https://www.drorberel.com/</loc><lastmod>2026-01-01</lastmod></url>
+  <url><loc>https://www.drorberel.com/thinking/the-em-dash-manifesto</loc><lastmod>2026-01-01</lastmod></url>
+  <url><loc>https://www.drorberel.com/thinking/its-not-this-its-that</loc><lastmod>2026-01-02</lastmod></url>
+  <url><loc>https://www.drorberel.com/lab/em-dash-ipsum</loc><lastmod>2026-01-03</lastmod></url>
+  <url><loc>https://www.drorberel.com/lab/the-dashinator</loc><lastmod>2026-01-03</lastmod></url>
 </urlset>

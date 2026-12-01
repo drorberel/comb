@@ -1,4 +1,4 @@
-# robots.txt for https://drorberel.com
+# robots.txt for https://www.drorberel.com
 # Everything public is crawlable. Each named group below repeats "Allow: /"
 # on purpose, so the permission is explicit for search and AI-search operators.
 # Note: a crawler with its own group ignores the "*" group, so every named
@@ -7,7 +7,7 @@
 # /work/ is NOT disallowed. Its pages carry <meta name="robots" content="noindex">,
 # and crawlers can only honour that if they are allowed to fetch the page.
 #
-# llms.txt (plain-language summary for AI agents): https://drorberel.com/llms.txt
+# llms.txt (plain-language summary for AI agents): https://www.drorberel.com/llms.txt
 
 User-agent: *
 Allow: /
@@ -49,4 +49,4 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
-Sitemap: https://drorberel.com/sitemap.xml
+Sitemap: https://www.drorberel.com/sitemap.xml
