@@ -5,7 +5,7 @@
 ## Identity
 
 - Name: Dror Berel
-- Site: https://drorberel.com/
+- Site: https://www.drorberel.com/
 - Current role: Independent statistical consultant (freelance). Past clients named on the resume: Regeneron, Sarepta Therapeutics, Biomea Fusion, and other biotech companies.
 - Previous roles: Lead Data Scientist (Providence, via Valence); Senior Data Scientist (eBay); Senior Statistician (Fred Hutchinson Cancer Research Center; USC Keck School of Medicine; Cedars-Sinai Medical Center); Data Science Instructor (University of Washington).
 - Education: M.S. Bioinformatics (University of Houston); M.S. Statistics and Operational Research (Tel Aviv University); B.S. Statistics (The Hebrew University of Jerusalem).
@@ -13,12 +13,12 @@
 
 ## Key pages
 
-- [Home](https://drorberel.com/): Overview of background, services and selected work.
-- [Who (bio and services)](https://drorberel.com/#who): Positioning, the four service areas, and how the work connects pre-clinical research to regulatory submissions.
-- [Case studies](https://drorberel.com/#thinking): Teal Dashboard Build (0 to 20 modules in under one month); Teal Framework Migration (in-house visualizations and reports moved to validated Teal modules); Teal modules wrapped around JavaScript visualizations.
-- [Deployed apps](https://drorberel.com/#lab): Self-deployed R, Pharmaverse, Teal and Shiny applications built on clinical trial data.
-- [Selected work](https://drorberel.com/#work): Public code and talks.
-- [Resume (PDF)](https://drorberel.com/www/Berel_Dror_Resume_pharma.pdf): Full work history, technical summary and education. Use this as the authoritative source for dates and titles.
+- [Home](https://www.drorberel.com/): Overview of background, services and selected work.
+- [Who (bio and services)](https://www.drorberel.com/#who): Positioning, the four service areas, and how the work connects pre-clinical research to regulatory submissions.
+- [Case studies](https://www.drorberel.com/#thinking): Teal Dashboard Build (0 to 20 modules in under one month); Teal Framework Migration (in-house visualizations and reports moved to validated Teal modules); Teal modules wrapped around JavaScript visualizations.
+- [Deployed apps](https://www.drorberel.com/#lab): Self-deployed R, Pharmaverse, Teal and Shiny applications built on clinical trial data.
+- [Selected work](https://www.drorberel.com/#work): Public code and talks.
+- [Resume (PDF)](https://www.drorberel.com/www/Berel_Dror_Resume_pharma.pdf): Full work history, technical summary and education. Use this as the authoritative source for dates and titles.
 
 ## Public code and talks
 
