@@ -1,10 +1,11 @@
 # Dror Berel
 
-> Dror Berel is a bio-statistician, R developer and real-world evidence (RWE) researcher based in Seattle, WA. He builds clinical-trial analysis pipelines (CDISC/ADaM, TLGs), validated R/Shiny and Teal dashboards, and machine-learning and causal-inference methods for pharmaceutical, biotech and health-data work. He has over 15 years of experience across academia, technology and pharma.
+> Dror Berel is a biostatistician, R developer and real-world evidence (RWE) researcher based in Seattle, WA. He builds clinical-trial analysis pipelines (CDISC/ADaM, TLGs), validated R/Shiny and Teal dashboards, and machine-learning and causal-inference methods for pharmaceutical, biotech and health-data work. He has over 15 years of experience across academia, technology and pharma.
 
 ## Identity
 
 - Name: Dror Berel
+- Headline: Dror Berel, Biostatistician & R Developer
 - Site: https://www.drorberel.com/
 - Current role: Independent statistical consultant (freelance). Past clients named on the resume: Regeneron, Sarepta Therapeutics, Biomea Fusion, and other biotech companies.
 - Previous roles: Lead Data Scientist (Providence, via Valence); Senior Data Scientist (eBay); Senior Statistician (Fred Hutchinson Cancer Research Center; USC Keck School of Medicine; Cedars-Sinai Medical Center); Data Science Instructor (University of Washington).

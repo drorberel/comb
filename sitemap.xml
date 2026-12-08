@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Indexable pages ONLY. Do not list gated /work/ pages (they're noindex).
-     Replace drorberel.com with your domain and update lastmod when pages change. -->
+     The leftover template pages in /thinking/ and /lab/ are noindex too: when one becomes
+     a real page, remove its noindex and list it here. Update lastmod when pages change. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.drorberel.com/</loc><lastmod>2026-01-01</lastmod></url>
-  <url><loc>https://www.drorberel.com/thinking/the-em-dash-manifesto</loc><lastmod>2026-01-01</lastmod></url>
-  <url><loc>https://www.drorberel.com/thinking/its-not-this-its-that</loc><lastmod>2026-01-02</lastmod></url>
-  <url><loc>https://www.drorberel.com/lab/em-dash-ipsum</loc><lastmod>2026-01-03</lastmod></url>
-  <url><loc>https://www.drorberel.com/lab/the-dashinator</loc><lastmod>2026-01-03</lastmod></url>
+  <url><loc>https://www.drorberel.com/</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>
