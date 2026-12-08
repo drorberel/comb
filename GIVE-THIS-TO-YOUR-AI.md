@@ -84,7 +84,7 @@ No page contains a raw email address. Any `<a class="email" data-user="you" data
 
 Two "rolls" on the homepage are driven by arrays at the bottom of `index.html`:
 
-- `wordroll`: the rotating word in the headline. The array next to `makeRoll(document.getElementById('wordroll')` is the source of truth. In the HTML, the **first** `roll__item` holds the canonical word and the **second is empty on purpose**; JS fills it on load. Keep it empty. If both carry text, a no-JS fetch, a crawler, a screen reader or an AI reading the raw markup gets the two words run together ("em-dashsemicolon") and the headline is corrupted everywhere the site is quoted.
+- `wordroll`: the rotating word in the tagline (`.hero-tag`) under the headline. The `<h1>` itself is static. The array next to `makeRoll(document.getElementById('wordroll')` is the source of truth. In the HTML, the **first** `roll__item` holds the canonical word and the **second is empty on purpose**; JS fills it on load. Keep it empty. If both carry text, a no-JS fetch, a crawler, a screen reader or an AI reading the raw markup gets the two words run together ("em-dashsemicolon") and the headline is corrupted everywhere the site is quoted.
 - `navroll`: the status line under the name in the sidebar. Same empty-second-item rule. **Its first phrase lives in three places** and all three must match exactly: the first `roll__item` in the HTML, the first string of the `navroll` array, and the string passed to `navObj.resetTo(...)` in the scroll-spy. The line is static on Home and rotates on the other sections.
 
 The `<h1>` carries `aria-label="<the canonical one-line headline>"`. That attribute is the headline as far as assistive tech and scrapers are concerned; the spans inside are the visual. A crawler note in an HTML comment sits just above it, and `llms.txt` repeats the canonical line.
@@ -94,8 +94,8 @@ The `<h1>` carries `aria-label="<the canonical one-line headline>"`. That attrib
 1. `<title>` and `og:title` in `index.html`
 2. the crawler-note comment above the `<h1>`
 3. the `<h1 aria-label>`
-4. the visible line-1 and line-3 spans, and the first `roll__item` (the canonical rotating word)
-5. the `wordroll` array (the canonical word stays first)
+4. the visible `.line` spans in the `<h1>`
+5. if the tagline changes: the first `roll__item` and the first word of the `wordroll` array, which must match
 6. the headline line in `llms.txt`
 7. any status line in `navroll` that quotes the headline
 
